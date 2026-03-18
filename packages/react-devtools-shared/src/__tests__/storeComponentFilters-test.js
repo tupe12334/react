@@ -231,7 +231,8 @@ describe('Store component filters', () => {
         [root]
           ▾ <Activity>
               <div>
-            <Activity>
+          ▾ <Activity>
+              <div>
       `);
 
       await actAsync(
@@ -243,6 +244,7 @@ describe('Store component filters', () => {
 
       expect(store).toMatchInlineSnapshot(`
         [root]
+            <div>
             <div>
       `);
 
@@ -257,7 +259,8 @@ describe('Store component filters', () => {
         [root]
           ▾ <Activity>
               <div>
-            <Activity>
+          ▾ <Activity>
+              <div>
       `);
     }
   });
